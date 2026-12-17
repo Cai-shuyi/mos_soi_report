@@ -1,1 +1,0 @@
-# SOI Self-Heating Report
